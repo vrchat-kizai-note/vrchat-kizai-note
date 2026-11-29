@@ -1,16 +1,23 @@
-## Hi there 👋
+# VRChat機材ノート
 
-<!--
-**vrchat-kizai-note/vrchat-kizai-note** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+VRChatを始める人のための、機材選びのメモです。VRゴーグル・PC・フルトラなどを、予算と遊び方に合わせて選ぶ手順をまとめています。
 
-Here are some ideas to get you started:
+サイト: https://vrchat-kizai-note.pages.dev/
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 主な記事
+
+[QuestでVRChatの始め方](https://vrchat-kizai-note.pages.dev/quest-start/)
+
+[VRChat用PCのスペック目安](https://vrchat-kizai-note.pages.dev/pc-spec/)
+
+[VRChatにおすすめのVRゴーグル比較](https://vrchat-kizai-note.pages.dev/headset-compare/)
+
+[VRChatの機材は総額いくら？ 総額の計算ツール](https://vrchat-kizai-note.pages.dev/budget-sim/)
+
+[VRChatが重い・カクつくときの対策](https://vrchat-kizai-note.pages.dev/lag/)
+
+[VRChatのVR酔い対策](https://vrchat-kizai-note.pages.dev/vr-sickness/)
+
+[フルボディトラッキングは要る？ 買う前に知りたいこと](https://vrchat-kizai-note.pages.dev/fbt-guide/)
+
+※ サイトには広告（アフィリエイト）リンクが含まれます。
